@@ -1,0 +1,6 @@
+{
+  "name": "MeFit",
+  "description": "A high-fidelity mobile-first AI and Augmented Reality weightlifting coach prototype for pitching presentations.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
